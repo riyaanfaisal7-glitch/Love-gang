@@ -1,0 +1,10 @@
+body{
+background-color:hotpink;
+  color:darkred;
+}
+h1{
+  color:darkred;
+}
+#noBtn {
+    position: relative;
+}
