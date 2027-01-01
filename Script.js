@@ -5,4 +5,4 @@ noBtn.style.position = "absolute";
   noBtn.style.top = Math.random() * 300 + "px";
 });
 const yesBtn = document.getElementById("yesBtn");
-yesBtn.addEventListener("click", function(){document.getElementById("message").innerText = "YES! They love you"});
+yesBtn.addEventListener("click", function(){document.getElementById("message").innerText = "abhi aya sir"});
